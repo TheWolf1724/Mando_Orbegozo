@@ -1,0 +1,33 @@
+# Compilados
+.gradle/
+.kotlin/
+build/
+bin/
+release/
+*.apk
+*.aab
+# Entorno local
+local.properties
+.idea/
+*.iml
+.claude/
+# Secretos y firma
+.env*
+*.key
+*.jks
+*.keystore
+keystore.properties
+*.pem
+*.pfx
+*.p12
+*.token
+*token*.txt
+credentials.*
+secrets.*
+# Notas de trabajo locales
+CLAUDE.md
+# Datos y registros
+datos/
+*.log
+docs/memoria/
+_copias/
